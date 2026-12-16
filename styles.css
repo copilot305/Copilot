@@ -243,7 +243,27 @@ button { cursor: pointer; }
 .compose-header { height: 48px; display: flex; align-items: center; justify-content: space-between; padding: 0 16px; color: #fff; background: #20293a; font-size: 13px; font-weight: 700; }
 .compose-close { width: 28px; height: 28px; border: 0; color: #dfe4ed; background: transparent; font-size: 18px; }
 .compose-modal form { height: calc(100% - 48px); display: flex; flex-direction: column; }
-.compose-modal input { height: 52px; flex: none; padding: 0 18px; border: 0; border-bottom: 1px solid var(--line); outline: 0; }
+.compose-field {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  align-items: center;
+  height: 52px;
+  flex: none;
+  padding: 0 18px;
+  border-bottom: 1px solid var(--line);
+  color: #69738a;
+  font-size: 13px;
+}
+.compose-field input {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  color: var(--ink);
+}
+.compose-field input::placeholder { color: #a7afbd; }
+.compose-modal form > input { height: 52px; flex: none; padding: 0 18px; border: 0; border-bottom: 1px solid var(--line); outline: 0; }
 .compose-modal textarea { flex: 1; resize: none; padding: 18px; border: 0; outline: 0; }
 .compose-footer { height: 64px; display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-top: 1px solid var(--line); }
 .send-button { height: 40px; display: flex; align-items: center; gap: 8px; padding: 0 18px; border: 0; border-radius: 8px; color: #fff; background: var(--blue); font-weight: 700; }
